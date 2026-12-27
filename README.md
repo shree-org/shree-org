@@ -1,9 +1,6 @@
 ## Hi there 👋
 
 
-**shree-org/shree-org** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on Electronics
 - 🌱 I’m currently learning Electronics hardware and software
